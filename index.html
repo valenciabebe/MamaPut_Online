@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>MamaPutOnline</title>
+        <link rel="stylesheet" href="./style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+        <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    </head>
+    <body>
+        <!-- Menu bar -->
+
+        <header class="header">
+
+            <nav class="navbar">
+
+                <!-- Logo -->
+
+                <div class="logo">
+                    <i class="fa-solid fa-bowl-food"></i>
+                    <span>MamaPut</span>Online
+                </div>
+
+                <!-- Search Bar -->
+
+                <div class="search-box">
+
+                    <input
+                        type="text"
+                        placeholder="Search meals...">
+
+                    <button>
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </button>
+
+                </div>
+
+                <!-- Menu -->
+
+                <ul class="nav-links">
+
+                    <li>
+                        <a href="#">Products</a>
+                    </li>
+
+                    <li>
+                        <a href="#">Services</a>
+                    </li>
+
+                    <li>
+                        <a href="#">Customer Service</a>
+                    </li>
+
+                    <li>
+                        <a href="#">Contact Us</a>
+                    </li>
+
+                </ul>
+            </nav>
+        </header>
+
+        <main class = "main-layout">
+            <aside class="sidebar">
+
+                <h3>Categories</h3>
+
+                <ul>
+
+                    <li>
+                        <a href="#egusi">Soups</a>
+                    </li>
+
+                    <li>
+                        <a href="#jollof">Rice Dishes</a>
+                    </li>
+
+                    <li>
+                        <a href="#abacha">Traditional Meals</a>
+                    </li>
+
+                    <li>
+                        <a href="#nkwobi">Special Delicacies</a>
+                    </li>
+
+                    <li>
+                        <a href="#products">View All</a>
+                    </li>
+
+                </ul>
+
+            </aside>
+            <section class="content-area">
+                <section class="hero">
+                    <!-- Hero Text -->
+
+                    <div class="hero-content">
+
+                        <h1>
+                            Authentic Nigerian Meals Delivered Fresh To Your Doorstep
+                        </h1>
+
+                        <p>
+                            From rich Egusi Soup to delicious Jollof Rice and
+                            mouth-watering traditional delicacies, don't miss
+                            the opportunity to enjoy homemade Nigerian meals
+                            from the comfort of your home.
+                        </p>
+
+                        <a href="#" class="cta-btn">
+                            Order Now
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                    <!-- Hero Image -->
+
+                    <div class="hero-image">
+
+                        <img
+                            src="https://images.squarespace-cdn.com/content/v1/614f831e90f08045038b4dae/9a18e8d0-efc6-4ca6-aa4c-656f7d53cd4e/Recipe-for-Egusi-Soup.png"
+                            alt="Steaming Nigerian Egusi Soup">
+
+                    </div>
+                </section>
+
+                <section class="products" id="products">
+
+                    <div class="section-heading">
+
+                        <h2>Our Delicious Meals</h2>
+
+                        <p>
+                            Freshly prepared Nigerian dishes available for
+                            immediate order.
+                        </p>
+
+                    </div>
+
+                    <div class="product-grid">
+
+                        <!-- Row 1 -->
+                        <article class="product-card" id="egusi">
+
+                            <div class="product-image">
+                                <img
+                                src="./Images/egusi-soup-main.jfif"
+                                alt="Egusi Soup">
+                            </div>
+
+                            <h3>Egusi Soup</h3>
+
+                            <p class="quantity">
+                                1 Bowl
+                            </p>
+
+                            <p class="price">
+                                ₦3,500
+                            </p>
+
+                        </article>
+
+                        <article class="product-card" id="jollof">
+                            <div class="product-image">
+                                <img
+                                src="images/jollof-rice.jfif"
+                                alt="jollof rice">
+                            </div>
+
+                            <h3>Jollof Rice</h3>
+                            <p class="quantity">1 Portion</p>
+                            <p class="price">₦2,500</p>
+                        </article>
+
+                        <article class="product-card" id="fried-rice">
+                            <div class="product-image">
+                                <img
+                                src="images/fried-rice.jfif"
+                                alt="fried-rice">
+                            </div>
+                            <h3>Fried Rice</h3>
+                            <p class="quantity">1 Portion</p>
+                            <p class="price">₦2,800</p>
+                        </article>
+
+                        <article class="product-card" id="okro">
+                            <div class="product-image">
+                                <img
+                                src="images/okra_soup.jfif"
+                                alt="okra Soup">
+                            </div>
+                            <h3>Okro Soup</h3>
+                            <p class="quantity">1 Bowl</p>
+                            <p class="price">₦3,000</p>
+                        </article>
+
+                        <!-- Row 2 -->
+
+                        <article class="product-card" id="ogbono">
+                            <div class="product-image">
+                                <img
+                                src="images/ogbono_soup.jfif"
+                                alt="ogbono Soup">
+                            </div>
+                            <h3>Ogbono Soup</h3>
+                            <p class="quantity">1 Bowl</p>
+                            <p class="price">₦3,200</p>
+                        </article>
+
+                        <article class="product-card" id="abacha">
+                            <div class="product-image">
+                                <img
+                                src="images/Abacha.jfif"
+                                alt="Abacha">
+                            </div>
+                            <h3>Abacha</h3>
+                            <p class="quantity">1 Plate</p>
+                            <p class="price">₦2,000</p>
+                        </article>
+
+                        <article class="product-card" id="nkwobi">
+                            <div class="product-image">
+                                <img
+                                src="images/nkwobi.jfif"
+                                alt="nkwobi">
+                            </div>
+                            <h3>Nkwobi</h3>
+                            <p class="quantity">1 Plate</p>
+                            <p class="price">₦4,500</p>
+                        </article>
+
+                        <article class="product-card" id="plantain">
+                            <div class="product-image">
+                                <img
+                                src="images/fried_plantian.jfif"
+                                alt="fried-plantian">
+                            </div>
+                            <h3>Fried Plantain</h3>
+                            <p class="quantity">10 Pieces</p>
+                            <p class="price">₦1,500</p>
+                        </article>
+
+                        <!-- Row 3 -->
+
+                        <article class="product-card" id="ewedu">
+                            <div class="product-image">
+                                <img
+                                src="images/amala.jfif"
+                                alt="Ewedu-amala">
+                            </div>
+                            <h3>Amala and Ewedu Soup</h3>
+                            <p class="quantity">1 Bowl</p>
+                            <p class="price">₦2,800</p>
+                        </article>
+
+                        <article class="product-card" id="okazi">
+                            <div class="product-image">
+                                <img
+                                src="images/okazi-soup-1-8.jpg"
+                                alt="Okazi Soup">
+                            </div>
+                            <h3>Okazi Soup</h3>
+                            <p class="quantity">1 Bowl</p>
+                            <p class="price">₦3,300</p>
+                        </article>
+
+                        <article class="product-card" id="edikaikong">
+                            <div class="product-image">
+                                <img
+                                src="images/edikaikong.jfif"
+                                alt="Edikaikong Soup">
+                            </div>
+                            <h3>Edikaikong Soup</h3>
+                            <p class="quantity">1 Bowl</p>
+                            <p class="price">₦3,700</p>
+                        </article>
+
+                        <article class="product-card" id="oha-soup">
+                            <div class="product-image">
+                                <img
+                                src="images/oha-soup.jfif"
+                                alt="Oha Soup">
+                            </div>
+                            <h3>Oha Soup</h3>
+                            <p class="quantity">1 Bowl</p>
+                            <p class="price">₦3,000</p>
+                        </article>
+                    </div>
+                </section>
+            </section>
+        </main>
+        <footer class="footer">
+
+            <div class="footer-content">
+
+                <div class="footer-brand">
+
+                    <h2>MamaPutOnline</h2>
+
+                    <p>
+                        Bringing authentic Nigerian meals directly to
+                        your doorstep with convenience, quality and
+                        unforgettable taste.
+                    </p>
+
+                </div>
+
+                <div class="footer-socials">
+
+                    <h3>Follow Us</h3>
+
+                    <div class="social-icons">
+
+                        <a href="#" aria-label="Facebook">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+
+                        <a href="#" aria-label="Instagram">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+
+                        <a href="#" aria-label="X">
+                            <i class="fa-brands fa-x-twitter"></i>
+                        </a>
+
+                        <a href="#" aria-label="TikTok">
+                            <i class="fa-brands fa-tiktok"></i>
+                        </a>
+
+                        <a href="#" aria-label="YouTube">
+                            <i class="fa-brands fa-youtube"></i>
+                        </a>
+
+                        <a href="#" aria-label="WhatsApp">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>
+                    &copy; 2026 MamaPutOnline. All Rights Reserved.
+                </p>
+
+            </div>
+        </footer>
+        
+    </body>
+</html>
