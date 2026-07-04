@@ -28,12 +28,7 @@ body{
     position:sticky;
     top:0;
     z-index:1000;
-
-    background:linear-gradient(
-        135deg,
-        #7A1C1C,
-        #0F3460
-    );
+    background-color: #C0392B;
 
 }
 
@@ -175,7 +170,7 @@ body{
     font-size:2rem;
     line-height:1.2;
 
-    color:#7A1C1C;
+    color:#C0392B;
 }
 
 .hero-content p{
@@ -208,7 +203,7 @@ body{
 
 .cta-btn:hover{
 
-    background:#7A1C1C;
+    background:#C0392B;
 
     transform:translateY(-3px);
 }
@@ -249,7 +244,7 @@ body{
 
 .sidebar{
 
-    background:#0F3460;
+    background:#4B5320;
 
     color:white;
 
@@ -303,7 +298,7 @@ body{
 
 .section-heading h2{
 
-    color:#7A1C1C;
+    color:#C0392B;
 
     margin-bottom:.5rem;
 }
@@ -345,7 +340,7 @@ body{
 
 .product-card h3{
 
-    color:#7A1C1C;
+    color:#C0392B;
 
     margin-bottom:1rem;
 }
@@ -411,7 +406,7 @@ body{
 
 .footer{
 
-    background:#0F3460;
+    background:#4B5320; 
 
     color:white;
 
@@ -482,7 +477,7 @@ body{
 
     border-radius:50%;
 
-    background:#7A1C1C;
+    background:#C0392B;
 
     color:white;
 

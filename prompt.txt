@@ -1,0 +1,190 @@
+MAMAPUTONLINE LANDING PAGE DOCUMENTATION USING THE DEWEY DECIMAL CLASSIFICATION (DDC) SYSTEM
+Project Title: MamaPutOnline Landing Page
+Project Description:
+MamaPutOnline is a responsive landing page developed using HTML5 and Vanilla CSS. The website is designed to promote and sell Nigerian meals online. The development process followed a mobile-first approach and utilized semantic HTML elements such as header, main, section, aside, article, and footer to improve accessibility, maintainability, and search engine optimization.
+========================================================
+1.0 LANDING PAGE
+Description:
+A responsive web page designed to showcase Nigerian food products, encourage customer engagement, and facilitate online ordering.
+Development Approach:
+Mobile-first design methodology
+Semantic HTML5 structure
+Responsive layouts using Flexbox and CSS Grid
+Cultural branding through colors, imagery, and typography
+Sticky navigation for improved user experience
+========================================================
+1.1 HEADER / MENU SECTION
+Prompt Used:
+"The first section of the landing page to be built is the header, also known as the menu section. Generate a MamaputOnline logo which will appear on the top left-hand corner of the menu bar. Menu bar should be in dark red and/or blue with subtitles like Products, Services, Customer Service, and Contact Us. The menu bar should have a search window on the very top right-hand corner. Remember to make design responsive for mobile and laptop. Use a mobile-first approach in design. Design should be modern while still having elements of cultural roots. The menu should also take position sticky such that it's visible on top of every section."
+Components Built:
+1.1.1 MamaputOnline Logo
+1.1.1.1 Bowl Food Icon
+1.1.1.2 Mamaput Text
+1.1.1.3 Online Text
+1.1.2 Search Section
+1.1.2.1 Search Input Field
+1.1.2.2 Search Button
+1.1.2.3 Search Icon
+1.1.3 Navigation Menu
+1.1.3.1 Products Link
+1.1.3.2 Services Link
+1.1.3.3 Customer Service Link
+1.1.3.4 Contact Us Link
+1.1.4 Responsive Navigation Layout
+1.1.4.1 Mobile Layout
+1.1.4.2 Tablet Layout
+1.1.4.3 Desktop Layout
+1.1.5 Sticky Navigation
+1.1.5.1 Position Sticky
+1.1.5.2 Top Position
+1.1.5.3 Z-Index Layering
+Design Decisions:
+Dark red represents warmth, spices, and traditional Nigerian cooking.
+Deep blue introduces professionalism and trust.
+Gold accents create a premium brand appearance.
+Sticky positioning improves accessibility across the entire page.
+========================================================
+1.2 HERO SECTION
+Prompt Used:
+"Build a hero section with a call-to-action button. The hero section should be at least 30% of the vertical length of the page and 100% of the screen width. The hero section should be vertically partitioned into two. One side should display a steaming, deliciously cooked Nigerian dish or soup while the other side should contain boldly written words inviting users not to miss the opportunity to buy from the online store."
+Components Built:
+1.2.1 Hero Container
+1.2.2 Hero Text Content
+1.2.2.1 Hero Heading
+1.2.2.2 Supporting Description
+1.2.2.3 Call-to-Action Button
+1.2.3 Hero Image Container
+1.2.3.1 Nigerian Food Image
+1.2.3.2 Responsive Image Scaling
+1.2.3.3 Object-Fit Property
+1.2.4 Hero Layout
+1.2.4.1 Mobile Column Layout
+1.2.4.2 Desktop Two-Column Layout
+Design Decisions:
+Large typography was used to immediately capture user attention.
+Food imagery was selected to stimulate appetite and encourage purchases.
+The CTA button serves as the primary conversion element.
+Flexbox was used to create the two-column layout.
+========================================================
+1.3 MAIN CONTENT STRUCTURE
+Prompt Used:
+"Using an aside tag by the side of the main, have a side panel on the left of the main section with items listed there and connecting users to the main section/product cards."
+Components Built:
+1.3.1 Main Element
+1.3.2 Aside Section
+1.3.2.1 Categories Heading
+1.3.2.2 Product Category Navigation
+1.3.3 Sidebar Navigation Links
+1.3.3.1 Soups
+1.3.3.2 Rice Dishes
+1.3.3.3 Traditional Meals
+1.3.3.4 Special Delicacies
+1.3.3.5 View All Products
+1.3.4 Sticky Sidebar
+1.3.4.1 Fixed Positioning During Scroll
+1.3.4.2 Product Navigation Support
+Design Decisions:
+Semantic aside element improves document structure.
+Sidebar allows quick navigation to product categories.
+Sticky behavior improves usability on large screens.
+========================================================
+1.4 PRODUCT SECTION
+Prompt Used:
+"Build the product section below the hero section. Build the section in such a way that we have three rows of product cards with about four product cards per row (minimum). The product cards should identify the product boldly, the quantity and the price in Naira."
+Additional Prompt Used:
+"For the product cards, I want us to have pictures in the product cards."
+Components Built:
+1.4.1 Product Section Container
+1.4.2 Product Heading
+1.4.2.1 Section Title
+1.4.2.2 Section Description
+1.4.3 Product Grid Layout
+1.4.3.1 Row One
+1.4.3.2 Row Two
+1.4.3.3 Row Three
+1.4.4 Product Cards
+1.4.4.1 Product Image
+
+1.4.4.2 Product Information
+    1.4.4.2.1 Product Name
+    1.4.4.2.2 Product Quantity
+    1.4.4.2.3 Product Price
+
+1.4.4.3 Product Action Button
+    1.4.4.3.1 Order Now Button
+
+1.4.5 Product Hover Effects
+1.4.5.1 Image Zoom Effect
+1.4.5.2 Card Elevation Effect
+1.4.6 Responsive Product Layout
+1.4.6.1 Mobile Single Column
+1.4.6.2 Tablet Two Columns
+1.4.6.3 Desktop Four Columns
+Design Decisions:
+CSS Grid was used for product arrangement.
+Images were included to improve visual appeal.
+Hover animations provide user feedback.
+Product pricing was displayed prominently for easy comparison.
+========================================================
+1.5 FOOTER SECTION
+Prompt Used:
+"Build a footer for the page that has all the social media links."
+Components Built:
+1.5.1 Footer Container
+1.5.2 Brand Information
+1.5.2.1 Company Name
+1.5.2.2 Company Description
+1.5.3 Social Media Section
+1.5.3.1 Facebook Link
+1.5.3.2 Instagram Link
+1.5.3.3 X (Twitter) Link
+1.5.3.4 TikTok Link
+1.5.3.5 YouTube Link
+1.5.3.6 WhatsApp Link
+1.5.4 Social Media Icons
+1.5.4.1 Circular Icon Containers
+1.5.4.2 Hover Effects
+1.5.4.3 Icon Animation
+1.5.5 Copyright Section
+1.5.5.1 Copyright Notice
+1.5.5.2 Footer Divider
+1.5.6 Responsive Footer Layout
+1.5.6.1 Mobile Column Layout
+1.5.6.2 Desktop Row Layout
+Design Decisions:
+Social media links improve customer engagement.
+Font Awesome icons improve visual recognition.
+Footer serves as the final interaction point for users.
+Responsive layout ensures accessibility across devices.
+========================================================
+2.0 TECHNOLOGIES USED
+2.1 HTML5
+2.1.1 Semantic Tags
+2.1.1.1 Header
+2.1.1.2 Main
+2.1.1.3 Section
+2.1.1.4 Aside
+2.1.1.5 Article
+2.1.1.6 Footer
+2.2 CSS3
+2.2.1 Flexbox
+2.2.2 CSS Grid
+2.2.3 Media Queries
+2.2.4 CSS Variables
+2.2.5 Hover Effects
+2.2.6 Transitions
+2.2.7 Transformations
+2.3 External Resources
+2.3.1 Google Fonts
+2.3.2 Font Awesome Icons
+========================================================
+3.0 RESPONSIVE DESIGN STRATEGY
+3.1 Mobile-First Development
+3.2 Tablet Optimization
+3.3 Desktop Optimization
+3.4 Flexible Layout Systems
+3.4.1 Flexbox
+3.4.2 CSS Grid
+3.5 Responsive Media Queries
+Outcome:
+The MamaPutOnline landing page successfully delivers a modern, culturally inspired, and responsive user experience for online food ordering while maintaining semantic HTML structure and clean CSS implementation.
